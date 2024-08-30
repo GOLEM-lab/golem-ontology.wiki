@@ -23,7 +23,7 @@ Relationships are dynamic rather than fixed ([Chaturvedi et al., 2015](https://a
 
 The module provides a framework for modeling social relationships in ontologies, with a focus on relationship roles, relationship history, and relationship events, as well as the dynamic nature of relationship. However, the module does not include the aspects like sign, strength, and frequency. 
 
-## Ontology ([diagram](#relationship_ontology.svg))
+## Ontology ([diagram](/relationship_ontology.svg))
 ### Class
   - **`dlp:social-relationship`**: Represents the social relationship.
   - **`dlp:course`**: Represents the relationship history, which is a descriptive counterpart of events.
@@ -39,7 +39,7 @@ The module provides a framework for modeling social relationships in ontologies,
 - **`dlp:plays`**: Indicates the role that a character assumes within the relationship, specifying the nature of the character's involvement (e.g., friend, lover).
 - **`dlp:participant-in`**: Indicates a character’s involvement in events that contribute to the development or evolution of the relationship. 
 
-## Example: Demonstrating the Ontology with "Harry Potter and the Deathly Hallows" ([diagram](#relationship_example.svg))
+## Example: Demonstrating the Ontology with "Harry Potter and the Deathly Hallows" ([diagram](/relationship_example.svg))
 
 ### Relationship Events (chronological order)
 - **Initial Friendship**: At the Burrow, Harry, Ron, and Hermione exhibit mutual support and shared resolve as they prepare to fight Voldemort. This represents their **friendship** with the role of **friend**.
@@ -58,7 +58,7 @@ In this example, we model two types of relationships and their evolution:
    - **Friendship**: In their friendship with Harry, Ron and Hermione both assume the role of **friend**.
    - **Romantic Love**: In their romantic relationship, Ron and Hermione take on the roles of **lover** and **beloved**.
 
-For details on how events relate to each other, see the [event module](#link).
+For details on how events relate to each other, see the [event module](/link).
 
 ## Advantages
 
