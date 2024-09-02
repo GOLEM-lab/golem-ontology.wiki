@@ -42,21 +42,21 @@ The module provides a framework for modeling social relationships in ontologies,
 ## Example: Demonstrating the Ontology with "Harry Potter and the Deathly Hallows" ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/relationship_module/relationship_example.svg))
 
 ### Relationship Events (chronological order)
-- **Initial Friendship**: At the Burrow, Harry, Ron, and Hermione exhibit mutual support and shared resolve as they prepare to fight Voldemort. This represents their **friendship** with the role of **friend**.
+- **Initial friendship**: At the Burrow, Harry, Ron, and Hermione exhibit mutual support and shared resolve as they prepare to fight Voldemort. This represents their **friendship** with the role of **friend**.
 
-- **Evolving Relationship**:
-  1. **Rescue Attempt**: Ron attempts to rescue Hermione while Bellatrix Lestrange tortures her with the Cruciatus Curse. Ron’s emotional breakdown and rescue attempt illustrate both **friendship** and the beginning of **romantic love**.
-  2. **Kiss in Safe House**: After escaping from Malfoy Manor, Ron and Hermione share a kiss in their safe house, marking the evolution to **romantic love**.
-  3. **Kiss in the Chamber of Secrets**: The kiss in the Chamber of Secrets solidifies their **romantic love**.
-  4. **The Battle of Hogwarts**: Showcase the **friendship** among the three characters. The kiss in the Chamber of Secrets falls within the context of the Battle of Hogwarts, demonstrating the dynamic nature of their relationship.
+- **Evolving relationship**:
+  1. **Rescue attempt**: Ron attempts to rescue Hermione while Bellatrix Lestrange tortures her with the Cruciatus Curse. Ron’s emotional breakdown and rescue attempt illustrate both **friendship** and the beginning of **romantic love**.
+  2. **Kiss in safe house**: After escaping from Malfoy Manor, Ron and Hermione share a kiss in their safe house, marking the evolution to **romantic love**.
+  3. **Kiss in the chamber of secrets**: The kiss in the Chamber of Secrets solidifies their **romantic love**.
+  4. **The battle of Hogwarts**: Showcase the **friendship** among the three characters. The kiss in the Chamber of Secrets falls within the context of the Battle of Hogwarts, demonstrating the dynamic nature of their relationship.
 
 In this example, we model two types of relationships and their evolution:
 
-1. **Romantic Love Evolving from Friendship**: We represent the romantic love between Ron and Hermione as an evolution from their initial friendship. 
+1. **Romantic love evolving from friendship**: We represent the romantic love between Ron and Hermione as an evolution from their initial friendship. 
 
-2. **Roles in Different Relationships**: 
+2. **Roles in different relationships**: 
    - **Friendship**: In their friendship with Harry, Ron and Hermione both assume the role of **friend**.
-   - **Romantic Love**: In their romantic relationship, Ron and Hermione take on the roles of **lover** and **beloved**.
+   - **Romantic love**: In their romantic relationship, Ron and Hermione take on the roles of **lover** and **beloved**.
 
 For details on how events relate to each other, see the [event module](/link).
 
@@ -64,16 +64,16 @@ For details on how events relate to each other, see the [event module](/link).
 
 This ontology addresses several complexities in modeling relationships:
 
-- **Handling Complex Relationships**: The ontology addresses complex relationships involving more than two characters, such as circular or triangular relationships. It divides relationships into two categories:
-  - **Homogeneous Relationships**: Relationships where all characters play the same role (e.g., all friends). For these, we use `dlp:involves` to link characters to the relationship, with all characters having the same role (e.g., friend).
-  - **Heterogeneous Relationships**: Relationships where characters play different roles (e.g., a love triangle). These are divided into pairs, allowing different relationships and roles to be represented. For example:
+- **Handling complex relationships**: The ontology addresses complex relationships involving more than two characters, such as circular or triangular relationships. It divides relationships into two categories:
+  - **Homogeneous relationships**: Relationships where all characters play the same role (e.g., all friends). For these, we use `dlp:involves` to link characters to the relationship, with all characters having the same role (e.g., friend).
+  - **Heterogeneous relationships**: Relationships where characters play different roles (e.g., a love triangle). These are divided into pairs, allowing different relationships and roles to be represented. For example:
     - Relationship A involves characters A and B, where A and B are lovers.
     - Relationship B involves characters B and C, where B and C are rivals.
 
-  This approach allows modeling nuanced aspects of relationships and distinguishing different roles in the same or different relationships. By using the role property, only one property, `involves`, is needed to link characters to relationships, and roles can be linked to E55 Type and controlled vocabulary. 
+  This approach allows modeling nuanced aspects of relationships and distinguishing different roles in the same or different relationships. By using the role property, only one property, `involves`, is needed to link characters to relationships, and roles can be linked to crm:E55_Type and controlled vocabulary. 
 
-- **Linking Relationships to Events**: The ontology links relationships to events through relationship history. This allows modeling the evolution and dynamics of relationships, as events or statives are significantly contribute to changes in relationships. By connecting events to relationships and participants, we can model how relationships evolve over time. 
+- **Linking relationships to events**: The ontology links relationships to events through relationship history. This allows modeling the evolution and dynamics of relationships, as events or statives are significantly contribute to changes in relationships. By connecting events to relationships and participants, we can model how relationships evolve over time. 
 
 ## Limitations
 
-**Sign and Strength Aspects**: Currently, the ontology model does not include aspects related to the sign (positive or negative) and strength (strong or weak) of relationships. These aspects contribute to a more detailed understanding of relationship semantics. Characters within the same relationship may have different attitudes (sign) and varying strengths of identification, which are not captured in this model.
+**Sign and strength aspects**: Currently, the ontology model does not include aspects related to the sign (positive or negative) and strength (strong or weak) of relationships. These aspects contribute to a more detailed understanding of relationship semantics. Characters within the same relationship may have different attitudes (sign) and varying strengths of identification, which are not captured in this model.
