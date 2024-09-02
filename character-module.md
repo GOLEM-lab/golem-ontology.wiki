@@ -26,7 +26,7 @@ For relationships between characters, see the [relationship module](https://gith
 - **`gc:G1_Character`**: Represents characters in fiction.
 - **`gc:G0_Character-Stoff`**: Represents character material.
 - **`lrm:F1_Work`**: Represents works of fiction.
-- **`dlp:quality`**: Represents character features.
+- **`gc:G2_Character_Feature`**: Represents character features.
 - **`crm:E55_Type`**: Represents types of characters (e.g., original or fanfiction) and types of works (e.g., original or fanfiction).
 
 ### Properties
