@@ -31,7 +31,7 @@ The module provides a framework for modeling social relationships in ontologies,
   - **`dlp:perdurant`**: Represents events or statives within the relationship history.
   - **`gc:G1_Character`**: Represents the characters involved in the relationship. 
 
-### property 
+### Property 
 
 - **`dlp:involves`**: Identifies which characters are involved in the relationship. 
 - **`d-uses`**: Indicates that the relationship uses or requires other elements, such as roles and relationship history.
