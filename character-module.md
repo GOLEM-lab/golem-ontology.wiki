@@ -1,0 +1,58 @@
+# Character Module
+
+## Overview
+
+This module is designed to model characters in fiction. We create the class `gc:G1_Character` for characters, as a subclass of `crm:E89_Propositional_Object`. A character is a participant in a storyworld, distinct from real-world persons ([Jannidis, 2019](https://www-archiv.fdm.uni-hamburg.de/lhn/node/41.html)). We could align characters with the class [crm:E89_Propositional_Object](https://www.cidoc-crm.org/html/cidoc_crm_v7.1.3.html#E89), which comprises immaterial items that serve as topics of discourse and represent propositions about real or imaginary entities. 
+
+The concept of **Character-Stoff** is derived from the German term **Erzählstoff**, referring to narrative material, which represents the totality of different existing and potential materials for narrative variations, regardless of the medium (e.g., text, visual form, etc.) ([Zgoll et al, 2020](https://library.oapen.org/bitstream/handle/20.500.12657/23223/1/1006931.pdf#page=30). **Character-Stoff** encompasses the complete range of representations and interpretations of a character, including their traits, actions, relationships, and roles across all possible narratives and fictions.
+
+For modeling character traits or features, we use the DOLCE class [quality](https://www.w3.org/2001/sw/BestPractices/WNET/DLP3941_daml.html#quality%20#5), which represents inherent properties or features of a character. These can include:
+- **Biological features**: e.g., birth, death
+- **Physical features**: e.g., hair color, scar
+- **Psychological features**: e.g., personality
+
+## Scope
+
+This module includes:
+- Original and fanfiction characters
+- Character-Stoff and character traits
+- The works in which characters appear
+
+For relationships between characters, see the [relationship module](https://github.com/GOLEM-lab/golem-ontology/tree/main/relationship_module). For events involving characters, see the [event module](link-to-event-module).
+
+## Ontology ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/character_module/character_ontology.png))
+
+### Classes
+- **`gc:G1_Character`**: Represents characters in fiction.
+- **`gc:G0_Character-Stoff`**: Represents character material.
+- **`lrm:F1_Work`**: Represents works of fiction.
+- **`dlp:quality`**: Represents character features.
+- **`crm:E55_Type`**: Represents types of characters (e.g., original or fanfiction) and types of works (e.g., original or fanfiction).
+
+### Properties
+- **`crm:P130_shows_features_of`**: Links a character to its Character-Stoff.
+- **`dlp:has_quality`**: Links a character to its features.
+- **`golem:appearsIn`**: Links a character to the work they appear in.
+- **`crm:P2_has_type`**: Links a character and a work to their type.
+- **`lrm:R1_is_logical_successor_of`**: Links works in the same series.
+
+## Example ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/character_module/character_example.png))
+
+Consider the character **Harry Potter**. This character can appear in multiple works, both original and fanfiction. For example:
+
+- **Original work**: "Harry Potter and the Philosopher's Stone" and "Harry Potter and the Chamber of Secrets".
+- **Fanfiction work**: "All We Need is Hope"([link](https://archiveofourown.org/works/50409514)).
+
+All instances of Harry Potter in these works are variations of the **Harry Potter Stoff**. Each manifestation of Harry Potter is linked to its corresponding work, and both the character and the work can be classified with types such as "original" or "fanfiction" to distinguish between them.
+
+Additionally, "Harry Potter and the Philosopher's Stone" and "Harry Potter and the Chamber of Secrets" are part of the same series. By using ontology reasoning, we can infer that the Harry Potter character in "Philosopher's Stone" is a logical successor of the character in "Chamber" because the works are logically successive within the series.
+
+Furthermore, all these variations of Harry Potter share the character feature of **bravery**.
+
+## Advantages
+
+This module addresses the connection between characters and their derived forms, their appearances in various works, and their inherent features. By employing the concept of **Character-Stoff**, we unify all variants of the same character under a cohesive framework. Properties such as `crm:P130_shows_features_of` enable us to link different variants of a character, avoiding the need to link each variant individually.
+
+## Limitations
+
+Not all class properties align perfectly with foundational ontologies like CIDOC CRM and DOLCE. For example, the property `golem:appearsIn`.
