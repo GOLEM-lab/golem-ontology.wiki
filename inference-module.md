@@ -42,7 +42,7 @@ Additionally, the inference may rely on a premise, meaning it is based on other 
 - **`crminf:J1_used_as_premise`**: Links the belief used as a premise for another belief.
 - **`crm:P16_used_specific_object`**: Links the source to the inference process.
 
-## Example 1: Relationship Inference ([diagram](https://github.com/GOLEM-lab/golem/ontology/blob/main/inference_module/inference_relationship_example.png))
+## Example 1: Relationship Inference ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/inference_module/inference_relationship_example.png))
 
 This example illustrates how relationships between characters are inferred based on events.
 
