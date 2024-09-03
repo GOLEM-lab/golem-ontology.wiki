@@ -41,3 +41,31 @@ Additionally, the inference may rely on a premise, meaning it is based on other 
 - **`crminf:J3_applies`**: Links an inference process to its method.
 - **`crminf:J1_used_as_premise`**: Links the belief used as a premise for another belief.
 - **`crm:P16_used_specific_object`**: Links the source to the inference process.
+
+## Example 1: Relationship Inference
+
+This example illustrates how relationships between characters are inferred based on events.
+
+### Statement
+
+Hermione Granger and Ron Weasley are involved in a romantic relationship.
+
+- **Subject**: romantic_love (`dlp:relationship`)
+- **Predicate**: `dlp:involves`
+- **Object**: Hermione Granger and Ron Weasley (`gc:G1_Character`)
+
+### Inference Process
+
+The inference-making process for this relationship statement involves the following:
+
+1. **Premise**: The relationship forms based events. In this case, the premise is the event statement: "Hermione Granger and Ron Weasley participated in a kissing event during the Battle of Hogwarts."
+   
+2. **Method**: This relationship was inferred based on ontology rules. Specifically, the formation of the relationship is inferred from events.
+
+3. **Premise Belief**: The premise belief (the kissing event) requires another inference process. This secondary inference process uses a textual source as evidence for the kissing event, which is a paragraph in the work "Harry Potter and Deathly Hallows".
+
+### Premise Belief
+
+- **Event Statement**: "Hermione Granger and Ron Weasley participated in a kissing event during the Battle of Hogwarts."
+  - **Source**: The source for this event is a `crm:E73_Information_Object`, which could be a text or metadata describing the event.
+  - **Inference Method**: This event is inferred through manual annotation of the text, which would be linked via `crminf:I3_Inference_Logic`.
