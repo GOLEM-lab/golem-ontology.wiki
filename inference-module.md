@@ -11,7 +11,7 @@ This module covers three key aspects of inference:
 2. **Method of inference**: The logic or methodology applied to make the inference.
 3. **Premise for inference**: Other statements or propositions that the inference is based on.
 
-## Ontology
+## Ontology ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/inference_module/inference_ontology.png))
 
 In this module, any statement within the ontology (e.g., character has features, character involved in relationships) is considered as `crminf:I2_Belief`. The formal representation of this belief is encapsulated in `crminf:I4_Proposition_Set`, which can be:
 - A single RDF triple (atomic proposition).
