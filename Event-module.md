@@ -15,7 +15,9 @@ The module also includes:
 - The characters participating in the event and their psychological states.
 - Special objects present in the event that may play a significant role in the narrative.
 
-### Ontology Classes
+### Ontology ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/event_module/event_example.png))
+
+#### Classes
 
 - **`gc:G5_Narrative_Event`**: Aligns with `dlp:perdurant`, focusing on active events such as processes or changes of state. It can encompass physical events or psychological events like recalling or thinking.
   
@@ -29,7 +31,7 @@ The module also includes:
 
 - **`dlp:time-interval`**: Includes both the duration and specific time points at which events occur.
 
-### Properties
+#### Properties
 The module includes the following properties to establish relationships between events:
 
 - `dlp:follows` (`precedes`): Indicates the sequential relationship between events.
@@ -44,7 +46,7 @@ The module includes the following properties to establish relationships between 
 
 - `dlp:participant`: Identifies characters or objects participating in the event.
 
-### Example
+### Example ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/event_module/event_ontology.png))
 In Harry Potter and the Goblet of Fire, the Yule Ball event occurs on Christmas Eve. This event includes (temporally-includes) several individual events:
 
 1. Hermione arrives at the ball with Viktor Krum.
