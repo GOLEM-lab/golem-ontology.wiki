@@ -1,7 +1,11 @@
 # Inference Module
 
 ## Overview
-The Inference Module within the GOLEM framework is specifically designed to address the complexities of observational data in the realm of narrative and fiction. Observations can be formalized as statement with subject, predicate, and object. The **Inference Module** models the provenance of any statement within the GOLEM framework, focusing on how inferences are made. Our module captures not only statements but also the methods and sources that inform them. This approach acknowledges the multiplicity of interpretations that can arise from the same source, reflecting the reality that different methods can lead to varied conclusions. By modeling the relationships between statements, methods, and sources, the Inference Module enhances transparency and traceability. It ensures a clear path from source and method to the final assertions, enabling users to navigate the complexities of literary interpretations ([Carroll, 2015](https://www.taylorfrancis.com/chapters/edit/10.4324/9781315708935-30/interpretation-no%C3%ABl-carroll)).
+The **Inference Module** within the GOLEM framework is designed to handle the complexities of observational data in narrative and fiction. Observations are formalized as statements consisting of a subject, predicate, and object. The module not only captures these statements but also models their provenance, focusing on how inferences are made. By documenting the methods and sources behind each statement, the module reflects the multiplicity of interpretations that can arise from the same source—acknowledging that different approaches may lead to different conclusions.
+
+Similar to the approaches used by [MiMoTextBase](https://mimotext.github.io/MiMoTextBase_Tutorial/aboutMiMoTextBase.html) and [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page), which prioritize provenance and multi-perspectival data, the Inference Module captures multiple layers of scholarly analysis and interpretation. In **MiMoText**, statements from secondary literature (such as literary histories and scholarly articles) are enriched by linking them to metadata and critical interpretations ([Schöch et al., 2022](https://mimotext.uni-trier.de/smart-modelling-for-literary-history/)). This process is similar to how the Inference Module connects methods and sources to the statements within the GOLEM framework. **Wikidata** similarly handles knowledge representation by ensuring that each statement about an entity (e.g., an author or literary work) includes detailed provenance information and reflects the perspectives that shaped it.
+
+By modeling the relationships between statements, methods, and sources, the Inference Module enhances both transparency and traceability. It clearly maps the path from source and method to final conclusions, helping users navigate the complexities of literary interpretation and research ([Carroll, 2015](https://www.taylorfrancis.com/chapters/edit/10.4324/9781315708935-30/interpretation-no%C3%ABl-carroll)).
 
 ## Scope
 The Inference Module models any GOLEM statement using the `crm:E13_Attribute_Assignment` class, which captures the attribution of properties to subjects. The subject of the statement is linked using `crm:P140_assigned_attribute_to`, and the object or value is linked using `crm:P141_assigned`. The module also includes the sources and methods used to generate the statement. It also allows one `crm:E13_Attribute_Assignment` to serve as the source or premise for another.
@@ -90,3 +94,15 @@ By employing **`crm:E13_Attribute_Assignment`**, the module allows for the repre
 ## Extension Potentiality
 
 Our inference module by utilizing E13 has the potential to combine [MITE ontology](https://github.com/appliedontolab/MITE) as an extension. MITE provides a more detailed classification of observation types, including: (i) basic observation (BasicObs), (ii) argumentation observation (ArgumentObs), and (iii) source observation (SourceObs). While our model mainly focuses on basic observations, the MITE framework expands this by offering a richer structure for representing different types of scholarly observations, making it suitable for more complex scenarios involving debates.
+
+## Reference
+
+Bekiari, C., Bruseker, G., Canning, E., Doerr, M., Michon, P., Ore, C.-E., Stead, S., & Velios, A. (2024, October). *Conceptual reference model (CIDOC CRM), version 7.3* (Tech. rep.). CIDOC CRM-SIG.
+
+Carroll, N. (2015). Interpretation. In *The Routledge companion to philosophy of literature* (pp. 302–312). Routledge.
+
+Doerr, M., Kritsotaki, A., Rousakis, Y., Hiebel, G., & Theodoridou, M. (2023, October). *CRMsci: The scientific observation model* (Tech. rep.). CIDOC CRM-SIG.
+
+Sanfilippo, E. M., & Ferrario, R. (2024). *D3.1—Observations modeling: State of the art*.
+
+Schöch, C., Hinzmann, M., Röttgermann, J., Dietz, K., & Klee, A. (2022). Smart modelling for literary history. *International Journal of Humanities and Arts Computing, 16*(1), 78–93.
