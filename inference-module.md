@@ -1,16 +1,16 @@
 # Inference Module
 
 ## Overview
-The **Inference Module** models the provenance of any statement within the **GOLEM framework**, focusing on how inferences are made. It captures not just the statement but also the **methods** and **sources** used in the process. This module supports cases where the same source can be interpreted through different methods, potentially leading to varied conclusions. Similarly, the same statement can be inferred from multiple sources. By modeling these relationships, the **Inference Module** ensures transparency, providing a traceable path from source and method to final assertions and statements.
+The Inference Module within the GOLEM framework is specifically designed to address the complexities of observational data in the realm of narrative and fiction. Observations can be formalized as statement with subject, predicate, and object. The **Inference Module** models the provenance of any statement within the GOLEM framework, focusing on how inferences are made. Our module captures not only statements but also the methods and sources that inform them. This approach acknowledges the multiplicity of interpretations that can arise from the same source, reflecting the reality that different methods can lead to varied conclusions. By modeling the relationships between statements, methods, and sources, the Inference Module enhances transparency and traceability. It ensures a clear path from source and method to the final assertions, enabling users to navigate the complexities of literary interpretations ([Carroll, 2015](https://www.taylorfrancis.com/chapters/edit/10.4324/9781315708935-30/interpretation-no%C3%ABl-carroll)).
 
 ## Scope
-The **Inference Module** models any GOLEM statement using the `crm:E13_Attribute_Assignment` class, which captures the attribution of properties to subjects. The subject of the statement is linked using `crm:P140_assigned_attribute_to`, and the object or value is linked using `crm:P141_assigned`. The module also includes the **sources** and **methods** used to generate the statement. It also allows one `crm:E13_Attribute_Assignment` to serve as the source or premise for another.
+The Inference Module models any GOLEM statement using the `crm:E13_Attribute_Assignment` class, which captures the attribution of properties to subjects. The subject of the statement is linked using `crm:P140_assigned_attribute_to`, and the object or value is linked using `crm:P141_assigned`. The module also includes the sources and methods used to generate the statement. It also allows one `crm:E13_Attribute_Assignment` to serve as the source or premise for another.
 
 ## Ontology ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/inference_module/inference_ontology.png))
 
 ### Classes
 
-- **`crm:E13_Attribute_Assignment`**: According to **CIDOC CRM**, this class represents the act of assigning a property to an object or asserting a relation between concepts (Bekiari et al., 2023). `crm:E13_Attribute_Assignment` allows for detailed modeling of attribution by specifying the **subject** and **object** of the attribution, capturing the type of property being attributed (`crm:E55_Type`), as well as linking statements to their **sources** and **methods**.
+- **`crm:E13_Attribute_Assignment`**: According to CIDOC CRM, this class represents the act of assigning a property to an object or asserting a relation between concepts ([Bekiari et al., 2023](https://www.cidoc-crm.org/sites/default/files/cidoc_crm_version_7.3.pdf)). `crm:E13_Attribute_Assignment` allows for detailed modeling of attribution by specifying the **subject** and **object** of the attribution, capturing the type of property being attributed (`crm:E55_Type`), as well as linking statements to their **sources** and **methods**.
   
 - **`crm:E55_Type`**: Represents the kind of property being assigned in the inference. It is the type of the assigned attributes in `crm:E13_Attribute_Assignment`.
 
@@ -24,7 +24,7 @@ The **Inference Module** models any GOLEM statement using the `crm:E13_Attribute
 
 - **`crm:P16_used_specific_object`**: Links to the **source** used for both methods.
 
-- **`crm:P32_used_general_technique`**: Links to the **techniques** applied for inference.
+- **`crm:P32_used_general_technique`**: Links to the **method** applied for inference.
 
 ---
 
@@ -86,3 +86,7 @@ This example involves two layers of inferences, where the **relationship inferen
 ## Advantages
 
 By employing **`crm:E13_Attribute_Assignment`**, the module allows for the representation of attributions and argumentation without necessarily tying them to beliefs, which are mental states that raise issues concerning intersubjective access ([Sanfilippo et al., 2024](https://www.loa.istc.cnr.it/mite/wp-content/uploads/2024/09/MITE_D3_1.pdf)). The **`crm:E13_Attribute_Assignment`**, as described in the CIDOC CRM, models the action of making attributions, offering a more flexible, neutral representation of interpretational claims across various scholarly frameworks. 
+
+## Extension Potentiality
+
+Our inference module by utilizing E13 has the potential to combine [MITE ontology](https://github.com/appliedontolab/MITE) as an extension. MITE provides a more detailed classification of observation types, including: (i) basic observation (BasicObs), (ii) argumentation observation (ArgumentObs), and (iii) source observation (SourceObs). While our model mainly focuses on basic observations, the MITE framework expands this by offering a richer structure for representing different types of scholarly observations, making it suitable for more complex scenarios involving debates.
