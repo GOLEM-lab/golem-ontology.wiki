@@ -10,7 +10,7 @@ The Inference Module models any GOLEM statement using the `crm:E13_Attribute_Ass
 
 ### Classes
 
-- **`crm:E13_Attribute_Assignment`**: According to CIDOC CRM, this class represents the act of assigning a property to an object or asserting a relation between concepts ([Bekiari et al., 2023](https://www.cidoc-crm.org/sites/default/files/cidoc_crm_version_7.3.pdf)). `crm:E13_Attribute_Assignment` allows for detailed modeling of attribution by specifying the **subject** and **object** of the attribution, capturing the type of property being attributed (`crm:E55_Type`), as well as linking statements to their **sources** and **methods**.
+- **`crm:E13_Attribute_Assignment`**: According to CIDOC CRM, this class represents the act of assigning a property to an object or asserting a relation between concepts ([Bekiari et al., 2024](https://www.cidoc-crm.org/sites/default/files/cidoc_crm_version_7.3.pdf)). `crm:E13_Attribute_Assignment` allows for detailed modeling of attribution by specifying the **subject** and **object** of the attribution, capturing the type of property being attributed (`crm:E55_Type`), as well as linking statements to their **sources** and **methods**.
   
 - **`crm:E55_Type`**: Represents the kind of property being assigned in the inference. It is the type of the assigned attributes in `crm:E13_Attribute_Assignment`.
 
