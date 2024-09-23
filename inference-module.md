@@ -8,13 +8,13 @@ The **Inference Module** models any GOLEM statement using the `crm:E13_Attribute
 
 ## Ontology ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/inference_module/inference_ontology.png))
 
-## Classes
+### Classes
 
 - **`crm:E13_Attribute_Assignment`**: According to **CIDOC CRM**, this class represents the act of assigning a property to an object or asserting a relation between concepts (Bekiari et al., 2023). `crm:E13_Attribute_Assignment` allows for detailed modeling of attribution by specifying the **subject** and **object** of the attribution, capturing the type of property being attributed (`crm:E55_Type`), as well as linking statements to their **sources** and **methods**.
   
 - **`crm:E55_Type`**: Represents the kind of property being assigned in the inference. It is the type of the assigned attributes in `crm:E13_Attribute_Assignment`.
 
-## Properties
+### Properties
 
 - **`crm:P140_assigned_attribute_to`**: Links the `crm:E13_Attribute_Assignment` to the **subject** of the statement.
   
@@ -55,8 +55,6 @@ In this example, we model the assignment of the topic "friendship" to the work *
 - **`crm:P16_used_specific_object`**: Links to the **source** (the text of *Harry Potter and the Philosopher's Stone*).
 - **`crm:P32_used_general_technique`**: Links to the **techniques** applied for inference (human reading or topic modelling).
 
----
-
 ## Example 2: Relationship Inference in *Harry Potter and the Deathly Hallows* ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/inference_module/inference_relationship_example.png))
 
 In this example, we model the inference of a **romantic relationship** between Ron Weasley and Hermione Granger, based on an event described in *Harry Potter and the Deathly Hallows*. The relationship is inferred from the event: "Running at Ron, she [Hermione] flung them around his neck and kissed him full on the mouth."
@@ -84,3 +82,7 @@ This example involves two layers of inferences, where the **relationship inferen
 - **`crm:P140_assigned_attribute_to`**: Links the attribute assignment to the relationship of **"Romantic Love"**.
 - **`crm:P141_assigned`**: Links the attribute assignment to the **characters**.
 - **`crm:P16_used_specific_object`**: The **event assignment** (Hermione kissing Ron) is used as the source for this **relationship assignment**, linking the two layers of inference.
+
+## Advantages
+
+By employing **`crm:E13_Attribute_Assignment`**, the module allows for the representation of attributions and argumentation without necessarily tying them to beliefs, which are mental states that raise issues concerning intersubjective access ([Sanfilippo et al., 2024](https://www.loa.istc.cnr.it/mite/wp-content/uploads/2024/09/MITE_D3_1.pdf)). The **`crm:E13_Attribute_Assignment`**, as described in the CIDOC CRM, models the action of making attributions, offering a more flexible, neutral representation of interpretational claims across various scholarly frameworks. 
