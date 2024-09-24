@@ -4,7 +4,7 @@
 
 The **Narrative Module** is designed to model the structure of narratives by introducing key concepts such as **`gc:G6_Fabula`** and **`gc:G7_Syuzhet`**, which represent the sequence of events in a narrative. 
 
-- **`gc:G6_Fabula`** refers to the events of a narrative in their natural chronological and causal order ([Abbott, 2019](https://www-archiv.fdm.uni-hamburg.de/lhn/node/27.html)). It represents the underlying structure of what happens in the story. The *fabula* can only be constructed by the reader by processing the events as they are presented by the *syuzhet*.
+- **`gc:G6_Fabula`** refers to the events of a narrative in their chronological and causal order ([Abbott, 2019](https://www-archiv.fdm.uni-hamburg.de/lhn/node/27.html)). It represents the underlying structure of what happens in the story. The *fabula* can only be constructed by the reader by processing the events as they are presented by the *syuzhet*.
 - **`gc:G7_Syuzhet`** (often translated as "plot") refers to how events are presented and organized in the narrative, reflecting the author's choices in structuring the story for a specific effect ([Kukkonen, 2019](https://www-archiv.fdm.uni-hamburg.de/lhn/node/115.html)).
 
 Both **`gc:G6_Fabula`** and **`gc:G7_Syuzhet`** are sequences of events, modeled as subclasses of **`dlp:course`**, which is a concept that selects and sequences events. A course describes the flow of events, and in narratives, it links to characters and their roles. This module further introduces **`gc:G9_Narrative_Function`** and **`gc:G10_Narrative_Role`**, which are the targets of **`gc:G6_Fabula`** and **`gc:G7_Syuzhet`**.
