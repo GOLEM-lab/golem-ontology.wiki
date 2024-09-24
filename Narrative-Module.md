@@ -10,7 +10,7 @@ The **Narrative Module** is designed to model the structure of narratives by int
 Both **`gc:G6_Fabula`** and **`gc:G7_Syuzhet`** are sequences of events, modeled as subclasses of **`dlp:course`**, which is a concept that selects and sequences events. A course describes the flow of events and, in narratives, it links to characters and their roles. This module further introduces **`gc:G9_Narrative_Function`** and **`gc:G10_Narrative_Role`**, which are the targets of **`gc:G6_Fabula`** and **`gc:G7_Syuzhet`**.
 
 - **`gc:G9_Narrative_Function`** refers to the functional roles that narrative units play within a story.
-- A **`G8_Narrative_Unit`** can be any minimal or fundamental component of narrative structure, such as:
+- A **`gc:G8_Narrative_Unit`** can be any minimal or fundamental component of narrative structure, such as:
   - **Hylemes**: Narrative statements that include a subject, predicate, and optional object, representing basic building blocks of narrative structure ([Zgoll et al., 2023](https://brill.com/edcollchap-oa/book/9789004539761/BP000012.xml); [Pannach, 2023](https://aclanthology.org/2023.law-1.2.pdf)).
   - **Proppian Functions**: Based on Vladimir Propp’s theory, these describe typical roles and actions that occur in traditional folk tales ([Propp, 1968](https://monoskop.org/images/f/f3/Propp_Vladimir_Morphology_of_the_Folktale_2nd_ed.pdf)).
   - **Motifs**: Recurring thematic elements across different narratives.
