@@ -17,7 +17,7 @@ Both **`gc:G6_Fabula`** and **`gc:G7_Syuzhet`** are sequences of events, modeled
 - **`gc:G10_Narrative_Role`** refers to the roles that characters play within a story, such as narrator, hero, or villain. Examples include **dramatis personae** from Propp's theories and archetypes from *commedia dell’arte* ([Lea, 1962](https://archive.org/details/italianpopularco0002leak)).
 
 Additionally, the module introduces **`gc:G11_Narrative_Stoff`**:
-- **`gc:G11_Narrative_Stoff`** represents the fundamental material or themes that form the basis of a narrative ([Zgoll et al., 2023](https://brill.com/edcollchap-oa/book/9789004539761/BP000012.xml)). These materials can manifest across different stories and mediums, and their arrangement can vary across different narratives. The stoff could be further link to specific type such as Aarne–Thompson–Uther Index ([ATU Index](https://en.wikipedia.org/wiki/Aarne%E2%80%93Thompson%E2%80%93Uther_Index)).
+- **`gc:G11_Narrative_Stoff`** represents the fundamental material or themes that form the basis of a narrative ([Zgoll et al., 2023](https://brill.com/edcollchap-oa/book/9789004539761/BP000012.xml)). These materials can manifest across different stories and mediums, and their arrangement can vary across different narratives. The stoff could be further linked to specific type such as Aarne–Thompson–Uther Index ([ATU Index](https://en.wikipedia.org/wiki/Aarne%E2%80%93Thompson%E2%80%93Uther_Index)).
 
 ## Scope
 
