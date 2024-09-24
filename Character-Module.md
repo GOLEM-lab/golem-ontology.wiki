@@ -7,7 +7,7 @@ This module is designed to model characters in fiction. We create the class `gc:
 The concept of **Character-Stoff** is derived from the German term **Erzählstoff**, referring to narrative material, which represents the totality of different existing and potential materials for narrative variations, regardless of the medium (e.g., text, visual form, etc.) ([Zgoll et al, 2020](https://library.oapen.org/bitstream/handle/20.500.12657/23223/1/1006931.pdf#page=30)). **Character-Stoff** encompasses the complete range of representations and interpretations of a character, including their features, actions, relationships, and roles across all possible narratives and fictions.
 
 For modeling character traits or features, we use the DOLCE class [quality](https://www.w3.org/2001/sw/BestPractices/WNET/DLP3941_daml.html#quality%20#5), which represents inherent properties or features of a character. These can include:
-- **Biological features**: e.g., birth, death
+- **Biographical features**: e.g., birth, death
 - **Physical features**: e.g., hair color, scar
 - **Psychological features**: e.g., personality
 
