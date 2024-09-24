@@ -12,7 +12,7 @@ Both **`gc:G6_Fabula`** and **`gc:G7_Syuzhet`** are sequences of events, modeled
 - A **`gc:G8_Narrative_Unit`** can be any minimal or fundamental component of narrative structure. This class is primarily introduced to allow to paraphrase and generalize narrative events, and allow for the comparative study of plot. For example, **hylemes** are narrative units, statements that include a subject, predicate, and optional object, representing basic building blocks of narrative structure ([Zgoll et al., 2023](https://brill.com/edcollchap-oa/book/9789004539761/BP000012.xml); [Pannach, 2023](https://aclanthology.org/2023.law-1.2.pdf)).
 - **`gc:G9_Narrative_Function`** refers to the functional roles that narrative units play within a story, such as:
   - **Proppian Functions**: Based on Vladimir Propp’s theory, these describe typical roles and actions that occur in traditional folk tales ([Propp, 1968](https://monoskop.org/images/f/f3/Propp_Vladimir_Morphology_of_the_Folktale_2nd_ed.pdf)).
-  - **Motifs**: Recurring thematic elements across different narratives.
+  - **Motifs**: Recurring thematic elements across different narratives. For example, some of the entries of Thompson's ([Motif-Index of Folk-Literature](https://en.wikipedia.org/wiki/Motif-Index_of_Folk-Literature)).
   
 - **`gc:G10_Narrative_Role`** refers to the roles that characters play within a story, such as narrator, hero, or villain. Examples include **dramatis personae** from Propp's theories and archetypes from commedia dell’arte ([Lea, 1962](https://archive.org/details/italianpopularco0002leak)).
 
