@@ -14,7 +14,7 @@ Both **`gc:G6_Fabula`** and **`gc:G7_Syuzhet`** are sequences of events, modeled
   - **Proppian Functions**: Based on Vladimir Propp’s theory, these describe typical roles and actions that occur in traditional folk tales ([Propp, 1968](https://monoskop.org/images/f/f3/Propp_Vladimir_Morphology_of_the_Folktale_2nd_ed.pdf)).
   - **Motifs**: Recurring thematic elements across different narratives. For example, some of the entries of Thompson's [Motif-Index of Folk-Literature](https://en.wikipedia.org/wiki/Motif-Index_of_Folk-Literature).
   
-- **`gc:G10_Narrative_Role`** refers to the roles that characters play within a story, such as narrator, hero, or villain. Examples include **dramatis personae** from Propp's theories and archetypes from commedia dell’arte ([Lea, 1962](https://archive.org/details/italianpopularco0002leak)).
+- **`gc:G10_Narrative_Role`** refers to the roles that characters play within a story, such as narrator, hero, or villain. Examples include **dramatis personae** from Propp's theories and archetypes from *commedia dell’arte* ([Lea, 1962](https://archive.org/details/italianpopularco0002leak)).
 
 Note: some literary and folklore theories proposed taxonomies that span across the three GOLEM classes **`gc:G8_Narrative_Unit`**, **`gc:G9_Narrative_Function`**, and **`gc:G10_Narrative_Role`**. For instance, 
 
