@@ -21,21 +21,20 @@ Relationships are dynamic rather than fixed ([Chaturvedi et al., 2015](https://a
 
 ## Scope
 
-The module provides a framework for modeling social relationships in ontologies, with a focus on relationship roles, relationship history, and relationship events, as well as the dynamic nature of relationship. However, the module does not include the aspects like sign, strength, and frequency. 
+The module provides a framework for modeling social relationships in ontologies, with a focus on relationship roles, and relationship events, as well as the dynamic nature of relationship. However, the module does not include the aspects like sign, strength, and frequency. 
 
 ## Ontology ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/relationship_module/relationship_ontology.svg))
 ### Class
   - **`dlp:social-relationship`**: Represents the social relationship.
-  - **`dlp:course`**: Represents the relationship history, which is a descriptive counterpart of events.
-  - **`dlp:role`**: Represents the roles required by the social relationship.
-  - **`dlp:perdurant`**: Represents events or statives within the relationship history.
+  - **`gc:G4_Relationship_Role`**: Represents the roles required by the social relationship.
+  - **`gc:G5_Narrative_Event`**: Represents events or statives within the relationship history.
   - **`gc:G1_Character`**: Represents the characters involved in the relationship. 
 
 ### Property 
 
 - **`dlp:involves`**: Identifies which characters are involved in the relationship. 
 - **`d-uses`**: Indicates that the relationship uses or requires other elements, such as roles and relationship history.
-- **`dlp:sequences`**: Indicates that relationship history sequences events (temporal) statives (durative).
+- **`dlp:generically-dependent-on`**: Indicates that a relationship dependent on G5_Narrative_Event.
 - **`dlp:plays`**: Indicates the role that a character assumes within the relationship, specifying the nature of the character's involvement (e.g., friend, lover).
 - **`dlp:participant-in`**: Indicates a character’s involvement in events that contribute to the development or evolution of the relationship. 
 
@@ -72,7 +71,7 @@ This ontology addresses several complexities in modeling relationships:
 
   This approach allows modeling nuanced aspects of relationships and distinguishing different roles in the same or different relationships. By using the role property, only one property, `involves`, is needed to link characters to relationships, and roles can be linked to crm:E55_Type and controlled vocabulary. 
 
-- **Linking relationships to events**: The ontology links relationships to events through relationship history. This allows modeling the evolution and dynamics of relationships, as events or statives are significantly contribute to changes in relationships. By connecting events to relationships and participants, we can model how relationships evolve over time. 
+- **Linking relationships to events**: The ontology links relationships to events. The relationship history is a sequence of events, which could be modelled by the relationship between events (see [event module](https://github.com/GOLEM-lab/golem-ontology/wiki/Event-module)). Instead of making relationship history as an class using `dlp:course`, as [Mika & Gangemi (2016)](https://www.researchgate.net/profile/Aldo-Gangemi/publication/245876966_Descriptions_of_Social_Relationships/links/56978c1608aea2d74375acf3/Descriptions-of-Social-Relationships.pdf) did, we use the property dlp:generically-dependent-on` to directly link relationship and event. In this way, we can simplify the model. Also, this allows modeling the evolution and dynamics of relationships, as events or statives are significantly contribute to changes in relationships. By connecting events to relationships and participants, we can model how relationships evolve over time. 
 
 ## Limitations
 
