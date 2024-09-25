@@ -7,7 +7,7 @@ The Golem Ontology aims to develop a comprehensive library of ontology modules t
 - **Coverage**: The library includes modules for characters, relationships, events, settings and spaces, narrative organization, and inference.
 
 The figure below is an overview of the main classes and their relationships.
-![GOLEM Core](GOLEM_core.png)
+![GOLEM core](https://github.com/GOLEM-lab/golem-ontology/blob/main/GOLEM_core.png)
 
 Each module in the library includes the following elements:
 
