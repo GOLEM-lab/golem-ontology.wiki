@@ -4,7 +4,7 @@
 The setting module models the narrative universe in which a story unfolds, encompassing the spatial, cultural, and social contexts that shape characters and events. The setting defines the situation and surroundings relevant to the narrative and can either be independent of or intertwined with events. Settings play a vital role in satisfying the narrative framework of a work, providing background where events occur and characters interact. A setting may change dynamically within a single work.
 
 ### Scope
-This module includes settings that incorporate elements like time, location, characters, and events, though these elements are not necessarily part of the setting itself. A setting must satisfy the narrative structure of the work it belongs to. It can evolve or be replaced by new settings as the story progresses. Nevertheless, a setting is linked to the whole work, not to specific events ([Ryan, 2015](https://www-archiv.fdm.uni-hamburg.de/lhn/node/55.html#7)).
+This module includes settings that incorporate elements like time, location, characters, and events, though these elements are not necessarily part of the setting itself. A setting must satisfy the narrative structure of the work it belongs to. It can evolve or be replaced by new settings as the story progresses. Nevertheless, a setting is linked to the whole work, not to specific events, e.g. "the setting of “Eveline” [by J. Joyce] is early 20th-century lower-middle-class Dublin" ([Ryan, 2015](https://www-archiv.fdm.uni-hamburg.de/lhn/node/55.html#7)).
 
 ### Ontology ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/setting_module/setting_ontology.png))
 
