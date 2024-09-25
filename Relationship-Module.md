@@ -19,7 +19,7 @@ Relationships are dynamic rather than fixed ([Chaturvedi et al., 2015](https://a
 
 The module provides a framework for modeling social relationships in ontologies, with a focus on relationship roles, and relationship events, as well as the dynamic nature of relationship. However, the module does not include other aspects like sign (valence), strength, and frequency. 
 
-## Ontology ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/relationship_module/relationship_ontology.svg))
+## Ontology ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/relationship_module/relationship_ontology.png))
 ### Class
   - **`dlp:social-relationship`**: Represents the social relationship.
   - **`gc:G4_Relationship_Role`**: Represents the roles required by the social relationship.
@@ -34,7 +34,7 @@ The module provides a framework for modeling social relationships in ontologies,
 - **`dlp:plays`**: Indicates the role that a character assumes within the relationship, specifying the nature of the character's involvement (e.g., friend, lover).
 - **`dlp:participant-in`**: Indicates a character’s involvement in events that contribute to the development or evolution of the relationship. 
 
-## Example: Demonstrating the Ontology with "Harry Potter and the Deathly Hallows" ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/relationship_module/relationship_example.svg))
+## Example: Demonstrating the Ontology with "Harry Potter and the Deathly Hallows" ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/relationship_module/relationship_example.png))
 
 ### Relationship Events (chronological order)
 - **Initial friendship**: At the Burrow, Harry, Ron, and Hermione exhibit mutual support and shared resolve as they prepare to fight Voldemort. This represents their **friendship** with the role of **friend**.
