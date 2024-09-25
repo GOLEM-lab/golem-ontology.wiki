@@ -16,8 +16,8 @@ Both **`gc:G6_Fabula`** and **`gc:G7_Syuzhet`** are sequences of events, modeled
   
 - **`gc:G10_Narrative_Role`** refers to the roles that characters play within a story, such as narrator, hero, or villain. Examples include **dramatis personae** from Propp's theories and archetypes from *commedia dell’arte* ([Lea, 1962](https://archive.org/details/italianpopularco0002leak)).
 
-Additionally, the module introduces **`gc:G11_Narrative_Stoff`**:
-- **`gc:G11_Narrative_Stoff`** represents the fundamental material or themes that form the basis of a narrative ([Zgoll et al., 2023](https://brill.com/edcollchap-oa/book/9789004539761/BP000012.xml)). These materials can manifest across different stories and mediums, and their arrangement can vary across different narratives. The stoff could be further linked to specific type such as Aarne–Thompson–Uther Index ([ATU Index](https://en.wikipedia.org/wiki/Aarne%E2%80%93Thompson%E2%80%93Uther_Index)).
+Additionally, the module introduces **`gc:G11_Narrative-Stoff`**:
+- **`gc:G11_Narrative-Stoff`** represents the fundamental material or themes that form the basis of a narrative ([Zgoll et al., 2023](https://brill.com/edcollchap-oa/book/9789004539761/BP000012.xml)). These materials can manifest across different stories and mediums, and their arrangement can vary across different narratives. The *Stoff* could be further linked to specific type such as Aarne–Thompson–Uther Index ([ATU Index](https://en.wikipedia.org/wiki/Aarne%E2%80%93Thompson%E2%80%93Uther_Index)).
 
 ## Scope
 
@@ -33,7 +33,7 @@ The **Narrative Module** models both **`gc:G6_Fabula`** (the chronological order
 - **`gc:G8_Narrative_Unit`**: The minimal building block of a narrative, such as a hyleme or a motif.
 - **`gc:G9_Narrative_Function`**: Describes the functional roles that narrative units perform in a story.
 - **`gc:G10_Narrative_Role`**: Describes the roles that characters play within the narrative.
-- **`gc:G11_Narrative_Stoff`**: Refers to the fundamental material or themes that form the basis of a narrative.
+- **`gc:G11_Narrative-Stoff`**: Refers to the fundamental material or themes that form the basis of a narrative.
 - **`gc:G1_Character`**: Represents characters within the narrative.
 - **`lrm:F1_Work`**: Represents the narrative or the idea behind the story.
 - **`lrm:F2_Expression`**: Represents a specific expression or version of a work, such as text, movie, or other mediums.
@@ -83,16 +83,16 @@ From these events, we can extract **eight hylemes** (narrative statements):
 In this example, the **fabula** (chronological order of events) and **syuzhet** (narrative presentation) differ. For example:
 
 - **Implied hyleme**: "[Tom Riddle is Voldemort]" is the first in the **fabula** (implied throughout the story) but is revealed only at the end in the **syuzhet**.
-- **Event Reordering**: In the **fabula**, "Voldemort falls backward and dies" happens **after** "Voldemort's curse rebounds," but in the **syuzhet**, these events are written in reverse order.
+- **Event reordering**: In the **fabula**, "Voldemort falls backward and dies" happens **after** "Voldemort's curse rebounds," but in the **syuzhet**, these events are written in reverse order.
 
-### Fabula, Narrative Stoff, and Representation
+### Fabula, Narrative-Stoff, and Representation
 
-The **fabula** demonstrates the **narrative stoff** that can be summarized as:
+The **fabula** demonstrates the **narrative *Stoff*** that can be summarized as:
 
 - "Voldemort dies as his own curse rebounds."
 - "The Elder Wand’s loyalty is revealed to be with Harry."
 
-This narrative stoff could be manifested across various representations, including movies, fan fiction, and other adaptations. The underlying sequence of events can remain the same, but different mediums may present the narrative elements differently.
+This narrative *Stoff* could be manifested across various representations, including movies, fanfiction, and other adaptations. The underlying sequence of events can remain the same, but different mediums may present the narrative elements differently.
 
 ### Proppian Functions and Dramatis Personae
 
@@ -108,11 +108,11 @@ The example also features two **dramatis personae**:
 
 ## Advantages
 
-This model offers an approach for representing and analyzing narratives. It is able to distinguish between the **`gc:G6_Fabula`** (chronological order of events) and **`gc:G7_Syuthet`** (narrative order), allowing for **comparative analysis** across different narratives. By modeling both structures separately, it enables researchers to analyze how the same sequence of events can be presented in multiple ways.
+This model offers an approach for representing and analyzing narratives. It is able to distinguish between the **`gc:G6_Fabula`** (chronological order of events) and **`gc:G7_Syuthet`** (narrative order), allowing for **comparative analysis** across different narratives. By modeling both structures separately, it enables researchers to analyze how sequences of events can be presented in multiple ways.
 
-Moreover, the model’s use of **`gc:G11_Narrative-Stoff`** allows for the representation of fundamental narrative material that can be **interpreted and reinterpreted** across various expressions—such as books, films, or fan fiction—while preserving the core events. This flexibility makes it easier to track how a narrative stoff is adapted and reshaped.
+Moreover, the model’s use of **`gc:G11_Narrative-Stoff`** allows for the representation of fundamental narrative material that can be **interpreted and reinterpreted** across various expressions—such as books, films, or fan fiction—while preserving the core events. This flexibility makes it easier to track how a narrative *Stoff* is adapted and reshaped.
 
-The use of the **`gc:G8_Narrative_Unit`** is a descriptive counterpart to events. It is an **information object** that refers to, but is distinct from, the actual event it describes. This distinction allows for the separate representation of the inference process that connects the narrative structure (**`gc:G6_Fabula`** and **`gc:G7_Syuthet`**) with the events themselves. The [inference module](https://github.com/GOLEM-lab/golem-ontology/wiki/inference-module) can then model how conclusions are drawn based on narrative interpretation, without conflating the actual events with their representations. By separating the narrative structure from the events, the model can apply different properties, such as **`dlp:follows`** (see [event module](https://github.com/GOLEM-lab/golem-ontology/wiki/Event-module)), to express relationships between events independently from how those events are sequenced or structured narratively. This distinction allows for more nuanced inference to be applied to both the events and the narrative structure within the ontology, making it a powerful tool for analyzing narrative forms and content.
+The use of the **`gc:G8_Narrative_Unit`** is a descriptive counterpart to events. It is an **information object** that refers to, but is distinct from, the actual event it describes. This distinction allows for the separate representation of the inference process that connects the narrative structure (**`gc:G6_Fabula`** and **`gc:G7_Syuthet`**) with the events themselves. The [inference module](https://github.com/GOLEM-lab/golem-ontology/wiki/inference-module) can then model how conclusions are drawn based on narrative interpretation, without conflating the actual events with their representations. By separating the narrative structure from the events, the model can apply different properties, such as **`dlp:follows`** (see [event module](https://github.com/GOLEM-lab/golem-ontology/wiki/Event-module)), to express relationships between events independently from how those events are sequenced or organized in the narrative. This distinction allows for more nuanced inference to be applied to both the events and the narrative structure within the ontology, making it a powerful tool for analyzing narrative forms and content.
 
 ## References
 
