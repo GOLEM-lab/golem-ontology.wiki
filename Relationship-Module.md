@@ -2,16 +2,12 @@
 
 ## Overview
 
-This module is designed to model social relationships among characters, utilizing concepts from DOLCE Lite Plus (DLP). A social relationship is defined as an interaction between cognitive agents, with roles assigned within these interactions ([DOLCE Lite Plus--Social Relationship](https://www.w3.org/2001/sw/BestPractices/WNET/DLP3941_daml.html#social-relationship)). 
+This module is designed to model social relationships among characters, utilizing concepts from DOLCE Lite Plus (DLP). A social relationship is defined as an interaction between agents, with roles assigned within these interactions ([DOLCE Lite Plus--Social Relationship](https://www.w3.org/2001/sw/BestPractices/WNET/DLP3941_daml.html#social-relationship)). 
 
 ### Relationship Characteristics 
 
-The module incorporates the following five characteristics of social relationships ([Mika & Gangemi, 2016)](https://www.researchgate.net/profile/Aldo-Gangemi/publication/245876966_Descriptions_of_Social_Relationships/links/56978c1608aea2d74375acf3/Descriptions-of-Social-Relationships.pdf):
+The module incorporates the following characteristics of social relationships ([Mika & Gangemi, 2016)](https://www.w3.org/2001/sw/Europe/events/foaf-galway/papers/fp/descriptions_of_social_relations/):
 
-- **Sign**: The nature of the relationship, categorized as positive or negative.
-- **Strength**: The intensity of the relationship, which can be strong or weak.
-- **Frequency**: How often the relationship occurs.
-- **Provenance**: The perception of the relationship, which may vary among agents.
 - **History**: The events (durative or temporal) that contribute to the development and changes in the relationship over time.
 - **Role**: The various roles that entities can assume within the relationship.
 
@@ -21,7 +17,7 @@ Relationships are dynamic rather than fixed ([Chaturvedi et al., 2015](https://a
 
 ## Scope
 
-The module provides a framework for modeling social relationships in ontologies, with a focus on relationship roles, and relationship events, as well as the dynamic nature of relationship. However, the module does not include the aspects like sign, strength, and frequency. 
+The module provides a framework for modeling social relationships in ontologies, with a focus on relationship roles, and relationship events, as well as the dynamic nature of relationship. However, the module does not include other aspects like sign (valence), strength, and frequency. 
 
 ## Ontology ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/relationship_module/relationship_ontology.svg))
 ### Class
