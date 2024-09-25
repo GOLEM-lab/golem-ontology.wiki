@@ -53,7 +53,7 @@ In this example, we model two types of relationships and their evolution:
    - **Friendship**: In their friendship with Harry, Ron and Hermione both assume the role of **friend**.
    - **Romantic love**: In their romantic relationship, Ron and Hermione take on the roles of **lover** and **beloved**.
 
-For details on how events relate to each other, see the [event module](/link).
+For details on how events relate to each other, see the [event module](https://github.com/GOLEM-lab/golem-ontology/wiki/Event-Module).
 
 ## Advantages
 
