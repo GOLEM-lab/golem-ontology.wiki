@@ -30,7 +30,7 @@ The module provides a framework for modeling social relationships in ontologies,
 
 - **`dlp:involves`**: Identifies which characters are involved in the relationship. 
 - **`d-uses`**: Indicates that the relationship uses or requires other elements, such as roles and relationship history.
-- **`dlp:generically-dependent-on`**: Indicates that a relationship dependent on G5_Narrative_Event.
+- **`dlp:generically-dependent-on`**: Indicates that a relationship dependent on `G5_Narrative_Event`.
 - **`dlp:plays`**: Indicates the role that a character assumes within the relationship, specifying the nature of the character's involvement (e.g., friend, lover).
 - **`dlp:participant-in`**: Indicates a character’s involvement in events that contribute to the development or evolution of the relationship. 
 
@@ -65,7 +65,7 @@ This ontology addresses several complexities in modeling relationships:
     - Relationship A involves characters A and B, where A and B are lovers.
     - Relationship B involves characters B and C, where B and C are rivals.
 
-  This approach allows modeling nuanced aspects of relationships and distinguishing different roles in the same or different relationships. By using the role property, only one property (`involves`) is needed to link characters to relationships, and roles can be defined as [`crm:E55_Type`](https://cidoc-crm.org/html/cidoc_crm_v7.1.3.html#E55) using a controlled vocabulary. 
+  This approach allows modeling nuanced aspects of relationships and distinguishing different roles in the same or different relationships. By using the role property, only one property (`dlp:involves`) is needed to link characters to relationships, and roles can be defined as [`crm:E55_Type`](https://cidoc-crm.org/html/cidoc_crm_v7.1.3.html#E55) using a controlled vocabulary. 
 
 - **Linking relationships to events**: The ontology links relationships to events. The relationship history is a sequence of events, which could be modelled by the relationship between events (see [event module](https://github.com/GOLEM-lab/golem-ontology/wiki/Event-module)). Instead of making relationship history as an class using `dlp:course`, as [Mika & Gangemi (2016)](https://www.researchgate.net/profile/Aldo-Gangemi/publication/245876966_Descriptions_of_Social_Relationships/links/56978c1608aea2d74375acf3/Descriptions-of-Social-Relationships.pdf) did, we use the property dlp:generically-dependent-on` to directly link relationship and event. In this way, we can simplify the model. Also, this allows modeling the evolution and dynamics of relationships, as events or statives are significantly contribute to changes in relationships. By connecting events to relationships and participants, we can model how relationships evolve over time. 
 
