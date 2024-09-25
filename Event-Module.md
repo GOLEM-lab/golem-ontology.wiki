@@ -27,7 +27,7 @@ The module also includes:
 
 - **`gc:G1_Character`**: Represents characters participant in the narrative events.
 
-- **`gc:G14_Object`**: Represents special objects present in certain events that may play significant roles in the narrative.
+- **`gc:G16_Object`**: Represents special objects present in certain events that may play significant roles in the narrative.
 
 - **`dlp:time-interval`**: Includes both the duration and specific time points at which events occur.
 
