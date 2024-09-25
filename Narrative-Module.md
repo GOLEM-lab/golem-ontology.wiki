@@ -2,12 +2,12 @@
 
 ## Overview
 
-The **Narrative Module** is designed to model the structure of narratives by introducing key concepts such as **`gc:G7_Fabula`** and **`gc:G7_Syuzhet`**, which represent the sequence of events in a narrative. 
+The **Narrative Module** is designed to model the structure of narratives by introducing key concepts such as **`gc:G7_Fabula`** and **`gc:G8_Syuzhet`**, which represent the sequence of events in a narrative. 
 
 - **`gc:G7_Fabula`** refers to the events of a narrative in their chronological and causal order ([Abbott, 2019](https://www-archiv.fdm.uni-hamburg.de/lhn/node/27.html)). It represents the underlying structure of what happens in the story. The *fabula* can only be constructed by the reader by processing the events as they are presented by the *syuzhet*.
-- **`gc:G7_Syuzhet`** (often translated as "plot") refers to how events are presented and organized in the narrative, reflecting the author's choices in structuring the story for a specific effect ([Kukkonen, 2019](https://www-archiv.fdm.uni-hamburg.de/lhn/node/115.html)).
+- **`gc:G8_Syuzhet`** (often translated as "plot") refers to how events are presented and organized in the narrative, reflecting the author's choices in structuring the story for a specific effect ([Kukkonen, 2019](https://www-archiv.fdm.uni-hamburg.de/lhn/node/115.html)).
 
-Both **`gc:G7_Fabula`** and **`gc:G7_Syuzhet`** are sequences of events, modeled as subclasses of **`dlp:course`**, which is a concept that selects and sequences events. A course describes the flow of events and, in narratives, it links to characters and their roles. This module further introduces **`gc:G10_Narrative_Function`** and **`gc:G11_Narrative_Role`**, which are the targets of **`gc:G7_Fabula`** and **`gc:G7_Syuzhet`**.
+Both **`gc:G7_Fabula`** and **`gc:G8_Syuzhet`** are sequences of events, modeled as subclasses of **`dlp:course`**, which is a concept that selects and sequences events. A course describes the flow of events and, in narratives, it links to characters and their roles. This module further introduces **`gc:G10_Narrative_Function`** and **`gc:G11_Narrative_Role`**, which are the targets of **`gc:G7_Fabula`** and **`gc:G8_Syuzhet`**.
 
 - A **`gc:G9_Narrative_Unit`** can be any minimal or fundamental component of narrative structure. This class is primarily introduced to allow to paraphrase and generalize narrative events, and allow for the comparative study of plot. For example, **hylemes** are narrative units, statements that include a subject, predicate, and optional object, representing basic building blocks of narrative structure ([Zgoll et al., 2023](https://brill.com/edcollchap-oa/book/9789004539761/BP000012.xml); [Pannach, 2023](https://aclanthology.org/2023.law-1.2.pdf)).
 - **`gc:G10_Narrative_Function`** refers to the functional roles that narrative units play within a story, such as:
@@ -21,7 +21,7 @@ Additionally, the module introduces **`gc:G14_Narrative-Stoff`**:
 
 ## Scope
 
-The **Narrative Module** models both **`gc:G7_Fabula`** (the chronological order of events) and **`gc:G7_Syuzhet`** (the order in which events are presented). It also includes concepts for narrative functions, roles, events, narrative stoff, and narrative units. The module aligns with the Propp Ontology ([Pannach et al., 2021](https://www.semantic-web-journal.net/content/lions-and-yakshis-ontology-based-narrative-structure-modelling-culturally-diverse-0)), capturing elements of Propp's narrative theory, as well as the hyleme theory for modeling narrative statements ([Pannach et al., 2024](https://ediss.uni-goettingen.de/handle/11858/15123)).
+The **Narrative Module** models both **`gc:G7_Fabula`** (the chronological order of events) and **`gc:G8_Syuzhet`** (the order in which events are presented). It also includes concepts for narrative functions, roles, events, narrative stoff, and narrative units. The module aligns with the Propp Ontology ([Pannach et al., 2021](https://www.semantic-web-journal.net/content/lions-and-yakshis-ontology-based-narrative-structure-modelling-culturally-diverse-0)), capturing elements of Propp's narrative theory, as well as the hyleme theory for modeling narrative statements ([Pannach et al., 2024](https://ediss.uni-goettingen.de/handle/11858/15123)).
 
 ## Ontology ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/narrative_module/narrative_ontology.png))
 
@@ -40,11 +40,11 @@ The **Narrative Module** models both **`gc:G7_Fabula`** (the chronological order
 
 ### Properties
 
-- **`dlp:sequences`**: Links **`gc:G7_Fabula`** or **`gc:G7_Syuzhet`** to the events they sequence.
-- **`rdfs:member`** (rdf:_1, rdf:_2, rdf:_3, etc.): Orders narrative units in a specific sequence in **`gc:G7_Fabula`** or **`gc:G7_Syuzhet`**.
+- **`dlp:sequences`**: Links **`gc:G7_Fabula`** or **`gc:G8_Syuzhet`** to the events they sequence.
+- **`rdfs:member`** (rdf:_1, rdf:_2, rdf:_3, etc.): Orders narrative units in a specific sequence in **`gc:G7_Fabula`** or **`gc:G8_Syuzhet`**.
 - **`dlp:atomic-part`**: Indicates that a narrative unit is an atomic part of a narrative (linked to **`lrm:F1_Work`**).
 - **`dlp:d-uses`**: Links a narrative or a narrative unit to its structure (as a **`dlp:course`**), its function, or its role.
-- **`dlp:modal-target`**: Links **`gc:G7_Fabula`** or **`gc:G7_Syuzhet`** to narrative functions or roles.
+- **`dlp:modal-target`**: Links **`gc:G7_Fabula`** or **`gc:G8_Syuzhet`** to narrative functions or roles.
 - **`dlp:plays`**: Links characters to the narrative roles they play in the narrative.
 - **`crm:P130_shows_features_of`**: Links **`gc:G7_Fabula`** to its underlying narrative stoff.
 - **`crm:P67_refers_to`**: Link **`gc:G9_Narrative_Unit`** to the events they refer to. 
@@ -108,11 +108,11 @@ The example also features two **dramatis personae**:
 
 ## Advantages
 
-This model offers an approach for representing and analyzing narratives. It is able to distinguish between the **`gc:G7_Fabula`** (chronological order of events) and **`gc:G8_Syuthet`** (narrative order), allowing for **comparative analysis** across different narratives. By modeling both structures separately, it enables researchers to analyze how sequences of events can be presented in multiple ways.
+This model offers an approach for representing and analyzing narratives. It is able to distinguish between the **`gc:G7_Fabula`** (chronological order of events) and **`gc:G8_Syuzhet`** (narrative order), allowing for **comparative analysis** across different narratives. By modeling both structures separately, it enables researchers to analyze how sequences of events can be presented in multiple ways.
 
 Moreover, the model’s use of **`gc:G14_Narrative-Stoff`** allows for the representation of fundamental narrative material that can be **interpreted and reinterpreted** across various expressions—such as books, films, or fan fiction—while preserving the core events. This flexibility makes it easier to track how a narrative *Stoff* is adapted and reshaped.
 
-The use of the **`gc:G9_Narrative_Unit`** is a descriptive counterpart to events. It is an **information object** that refers to, but is distinct from, the actual event it describes. This distinction allows for the separate representation of the inference process that connects the narrative structure (**`gc:G7_Fabula`** and **`gc:G8_Syuthet`**) with the events themselves. The [inference module](https://github.com/GOLEM-lab/golem-ontology/wiki/inference-module) can then model how conclusions are drawn based on narrative interpretation, without conflating the actual events with their representations. By separating the narrative structure from the events, the model can apply different properties, such as **`dlp:follows`** (see [event module](https://github.com/GOLEM-lab/golem-ontology/wiki/Event-module)), to express relationships between events independently from how those events are sequenced or organized in the narrative. This distinction allows for more nuanced inference to be applied to both the events and the narrative structure within the ontology, making it a powerful tool for analyzing narrative forms and content.
+The use of the **`gc:G9_Narrative_Unit`** is a descriptive counterpart to events. It is an **information object** that refers to, but is distinct from, the actual event it describes. This distinction allows for the separate representation of the inference process that connects the narrative structure (**`gc:G7_Fabula`** and **`gc:G8_Syuzhet`**) with the events themselves. The [inference module](https://github.com/GOLEM-lab/golem-ontology/wiki/inference-module) can then model how conclusions are drawn based on narrative interpretation, without conflating the actual events with their representations. By separating the narrative structure from the events, the model can apply different properties, such as **`dlp:follows`** (see [event module](https://github.com/GOLEM-lab/golem-ontology/wiki/Event-module)), to express relationships between events independently from how those events are sequenced or organized in the narrative. This distinction allows for more nuanced inference to be applied to both the events and the narrative structure within the ontology, making it a powerful tool for analyzing narrative forms and content.
 
 ## References
 
