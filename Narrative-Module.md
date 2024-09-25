@@ -29,7 +29,7 @@ The **Narrative Module** models both **`gc:G7_Fabula`** (the chronological order
 
 - **`gc:G5_Narrative_Event`**: Represents individual events within a narrative.
 - **`gc:G7_Fabula`**: Represents the chronological sequence of events as they occur in the story.
-- **`gc:G7_Syuzhet`**: Represents how events are structured and presented in the narrative.
+- **`gc:G8_Syuzhet`**: Represents how events are structured and presented in the narrative.
 - **`gc:G9_Narrative_Unit`**: The minimal building block of a narrative, such as a hyleme or a motif.
 - **`gc:G10_Narrative_Function`**: Describes the functional roles that narrative units perform in a story.
 - **`gc:G11_Narrative_Role`**: Describes the roles that characters play within the narrative.
