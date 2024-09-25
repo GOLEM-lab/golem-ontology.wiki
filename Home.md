@@ -9,4 +9,4 @@ The Golem Ontology aims to develop a comprehensive library of ontology modules t
 Each module in the library includes the following elements:
 
 - **Diagrams**: Visual representations of the ontology structure and examples for demonstration.
-- **RDF and SPARQL Queries**
+- **RDF and SPARQL Queries** (coming soon).
