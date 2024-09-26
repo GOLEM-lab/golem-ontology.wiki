@@ -56,3 +56,9 @@ This module addresses the connection between characters and their derived forms,
 ## Limitations
 
 Not all class properties align perfectly with foundational ontologies like CIDOC CRM and DOLCE. For example, the property `golem:appearsIn`.
+
+## References
+
+Jannidis, F. (2019). Character. In P. Hühn et al. (Eds.), *The living handbook of narratology*. Hamburg University.
+
+Zgoll, C. (2020). Myths as polymorphous and polystratic Erzählstoffe. In *Mythische Sphärenwechsel: Methodisch neue Zugänge zu antiken Mythen in Orient und Okzident* (pp. 9-82).
