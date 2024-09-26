@@ -72,3 +72,9 @@ This ontology addresses several complexities in modeling relationships:
 ## Limitations
 
 **Sign and strength aspects**: Currently, the ontology model does not include aspects related to the sign (positive or negative) and strength (strong or weak) of relationships. These aspects contribute to a more detailed understanding of relationship semantics. Characters within the same relationship may have different attitudes (sign) and varying strengths of identification, which are not captured in this model.
+
+## References
+
+Chaturvedi, S., Srivastava, S., Daume III, H., & Dyer, C. (2015). Modeling dynamic relationships between characters in literary novels. *arXiv preprint arXiv:1511.09376*. http://arxiv.org/abs/1511.09376
+
+Mika, P., & Gangemi, A. (2016). Descriptions of social relations. *Benefits*, 1, 14. https://doi.org/10.3390/benefits1010014
