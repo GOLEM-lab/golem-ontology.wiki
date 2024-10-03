@@ -40,7 +40,8 @@ In this example, we model the assignment of the topic "friendship" to the work *
 
 - **Subject**: *Harry Potter and the Philosopher's Stone*
 - **Object**: "Friendship"
-- **Property Type**: "Topic"
+- **Property Type**: "Topic" (indicates the type of assigned attribute)
+- **Property Type**: "crm:P129_is_about" (indicates the type of relationship between assigned attributes and the subject) 
 
 ### Methods
 
@@ -55,7 +56,7 @@ In this example, we model the assignment of the topic "friendship" to the work *
 
 - **`crm:P140_assigned_attribute_to`**: Links the work to the `crm:E13_Attribute_Assignment`.
 - **`crm:P141_assigned`**: Links the topic "friendship" to the `crm:E13_Attribute_Assignment`.
-- **`crm:P177_assigned_property_of_type`**: Indicates the type of property (topic).
+- **`crm:P177_assigned_property_of_type`**: Indicates the type of property.
 - **`crm:P16_used_specific_object`**: Links to the **source** (the text of *Harry Potter and the Philosopher's Stone*).
 - **`crm:P32_used_general_technique`**: Links to the **techniques** applied for inference (human reading or topic modelling).
 
