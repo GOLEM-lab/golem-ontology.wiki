@@ -6,7 +6,7 @@ This module is designed to model characters in fiction. We create the class `gc:
 
 The concept of **Character-Stoff** is derived from the German term **Erzählstoff**, referring to narrative material, which represents the totality of different existing and potential materials for narrative variations, regardless of the medium (e.g., text, visual form, etc.) ([Zgoll et al, 2020](https://library.oapen.org/bitstream/handle/20.500.12657/23223/1/1006931.pdf#page=30)). **Character-Stoff** encompasses the complete range of representations and interpretations of a character, including their features, actions, relationships, and roles across all possible narratives and fictions.
 
-For modeling character traits or features, we use the DOLCE class [quality](https://www.w3.org/2001/sw/BestPractices/WNET/DLP3941_daml.html#quality%20#5), which represents inherent properties or features of a character. These can include:
+We noticed that CIDOC CRM does not have a class for features that are not physical (`crm:E26_Physical_Feature`). Also, there is only `crm:E54_Dimension` for quantifiable features. Thus, for we create class `gc:G2_Feature`, which has subclasses `gc:G17_Character_Feature` and `gc:G18_Textual_Feature`. `gc:G2_Feature` is the qualitative attributes for various narrative elements, such as character. `gc:G17_Character_Feature`can include:
 - **Biographical features**: e.g., birth, death
 - **Physical features**: e.g., hair color, scar
 - **Psychological features**: e.g., personality
@@ -26,15 +26,15 @@ For relationships between characters, see the [relationship module](https://gith
 - **`gc:G1_Character`**: Represents characters in fiction.
 - **`gc:G0_Character-Stoff`**: Represents character material.
 - **`lrm:F1_Work`**: Represents works of fiction.
-- **`gc:G2_Character_Feature`**: Represents character features.
+- **`gc:G17_Character_Feature`**: Represents character features.
 - **`crm:E55_Type`**: Represents types of characters (e.g., original or fanfiction) and types of works (e.g., original or fanfiction).
 
 ### Properties
 - **`crm:P130_shows_features_of`**: Links a character to its Character-Stoff.
-- **`dlp:has_quality`**: Links a character to its features.
-- **`golem:appearsIn`**: Links a character to the work they appear in.
+- **`gc:hasFeature`**: Links a character to its features.
+- **`gc:appearsIn`**: Links a character to the work they appear in.
 - **`crm:P2_has_type`**: Links a character and a work to their type.
-- **`lrm:R1_is_logical_successor_of`**: Links works in the same series.
+- **`dlp:successor`**: Links works in the same series.
 
 ## Example ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/character_module/character_example.png))
 
@@ -49,13 +49,9 @@ Additionally, "Harry Potter and the Philosopher's Stone" and "Harry Potter and t
 
 Furthermore, all these variations of Harry Potter share the character feature of **bravery**.
 
-## Advantages
+## Reflection 
 
 This module addresses the connection between characters and their derived forms, their appearances in various works, and their inherent features. By employing the concept of **Character-Stoff**, we unify all variants of the same character under a cohesive framework. Properties such as `crm:P130_shows_features_of` enable us to link different variants of a character, avoiding the need to link each variant individually.
-
-## Limitations
-
-Not all class properties align perfectly with foundational ontologies like CIDOC CRM and DOLCE. For example, the property `golem:appearsIn`.
 
 ## References
 
