@@ -18,7 +18,7 @@ This module includes:
 - Character-Stoff and character traits
 - The works in which characters appear
 
-For relationships between characters, see the [relationship module](https://github.com/GOLEM-lab/golem-ontology/tree/main/relationship_module). For events involving characters, see the [event module](link-to-event-module).
+For relationships between characters, see the [relationship module](https://github.com/GOLEM-lab/golem-ontology/tree/main/relationship_module). For events involving characters, see the [event module](https://github.com/GOLEM-lab/golem-ontology/tree/main/event_module).
 
 ## Ontology ([diagram](https://github.com/GOLEM-lab/golem-ontology/blob/main/character_module/character_ontology.png))
 
