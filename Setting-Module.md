@@ -38,7 +38,7 @@ This module includes settings that incorporate elements like time, location, cha
 
 - **`dlp:generic-location-of`**: Identifies the location of a character or object within a narrative setting.
 
-- **`dlp:used-in` (use-of)**: In dynamic settings where the narrative location or context moves (such as travel or transitions), this property links objects that are actively used in the action.
+- **`crm:P16_used_specific_object`**: In dynamic settings where the narrative location or context moves (such as travel or transitions), this property links vehicles that are actively used in the action. Also, in general, it indicates any objects used in an action.
 
 - **`dlp:participant-in`**: Connects a character or object with the narrative events they take part in within the setting.
 
