@@ -31,8 +31,8 @@ For relationships between characters, see the [relationship module](https://gith
 
 ### Properties
 - **`crm:P130_shows_features_of`**: Links a character to its Character-Stoff.
-- **`gc:hasFeature`**: Links a character to its features.
-- **`gc:appearsIn`**: Links a character to the work they appear in.
+- **`gc:GP0_has_feature (GP0i_is_feature_of)`**: Links a character to its features.
+- **`gc:GP1_is_character_in (GP1i_has_Character)`**: Links a character to the work they appear in.
 - **`crm:P2_has_type`**: Links a character and a work to their type.
 - **`dlp:successor`**: Links works in the same series.
 
