@@ -42,10 +42,10 @@ The **Narrative Module** models both **`gc:G7_Fabula`** (the chronological order
 
 - **`dlp:sequences`**: Links **`gc:G7_Fabula`** or **`gc:G8_Syuzhet`** to the events they sequence.
 - **`rdfs:member`** (rdf:_1, rdf:_2, rdf:_3, etc.): Orders narrative units in a specific sequence in **`gc:G7_Fabula`** or **`gc:G8_Syuzhet`**.
-- **`dlp:atomic-part`**: Indicates that a narrative unit is an atomic part of a narrative (linked to **`lrm:F1_Work`**).
-- **`dlp:d-uses`**: Links a narrative or a narrative unit to its structure (as a **`dlp:course`**), its function, or its role.
-- **`dlp:modal-target`**: Links **`gc:G7_Fabula`** or **`gc:G8_Syuzhet`** to narrative functions or roles.
-- **`dlp:plays`**: Links characters to the narrative roles they play in the narrative.
+- **`dlp:proper-part`**: Indicates that a narrative unit is a proper part of a narrative (linked to **`lrm:F1_Work`**).
+- **`dlp:d-uses`**: Links a work or a narrative unit to its organizing principle (as a **`dlp:course`**) or its function.
+- **`dlp:modal-target`**: Links **`gc:G7_Fabula`** or **`gc:G8_Syuzhet`** to narrative functions or relationship roles.
+- **`dlp:plays`**: Links characters to the narrative role they play in the narrative; it also links narrative units to their narrative functions.
 - **`crm:P130_shows_features_of`**: Links **`gc:G7_Fabula`** to its underlying narrative stoff.
 - **`crm:P67_refers_to`**: Link **`gc:G9_Narrative_Unit`** to the events they refer to. 
 
