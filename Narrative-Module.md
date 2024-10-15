@@ -85,7 +85,7 @@ In this example, the **fabula** (chronological order of events) and **syuzhet** 
 
 ### Fabula, Narrative-Stoff, and Works
 
-The **fabula** (`gc:G7`) manifests the **narrative *Stoff* (`gc:G14`) that can be summarized as:
+The **fabula** (`gc:G7`) manifests the **narrative *Stoff*** (`gc:G14`) that can be summarized as:
 
 - "Voldemort dies as his own curse rebounds."
 - "The Elder Wand’s loyalty is revealed to be with Harry."
