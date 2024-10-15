@@ -67,7 +67,7 @@ Based on the sentence structure and the main verbs, we can extract several key e
 
 ### Hylemes and Narrative Order
 
-From these events, we can extract **eight hylemes** (narrative statements):
+From these events, we can extract **eight hylemes** (narrative units):
 
 1. [Tom Riddle is Voldemort]
 2. Voldemort casts the "Avada Kedavra" curse.
@@ -108,11 +108,11 @@ The example also features two **dramatis personae**:
 
 ## Advantages
 
-This model offers an approach for representing and analyzing narratives. It is able to distinguish between the **`gc:G7_Fabula`** (chronological order of events) and **`gc:G8_Syuzhet`** (narrative order), allowing for **comparative analysis** across different narratives. By modeling both structures separately, it enables researchers to analyze how sequences of events can be presented in multiple ways.
+This model offers an approach for representing and analyzing narratives. It is able to distinguish between the **`gc:G7_Fabula`** (chronological order of events) and **`gc:G8_Syuzhet`** (presentation order), allowing for **comparative analysis** across different narratives. By modeling both structures separately, it enables researchers to analyze how sequences of events can be presented in multiple ways.
 
 Moreover, the model’s use of **`gc:G14_Narrative-Stoff`** allows for the representation of fundamental narrative material that can be **interpreted and reinterpreted** across various expressions—such as books, films, or fan fiction—while preserving the core events. This flexibility makes it easier to track how a narrative *Stoff* is adapted and reshaped.
 
-The use of the **`gc:G9_Narrative_Unit`** is a descriptive counterpart to events. It is an **information object** that refers to, but is distinct from, the actual event it describes. This distinction allows for the separate representation of the inference process that connects the narrative structure (**`gc:G7_Fabula`** and **`gc:G8_Syuzhet`**) with the events themselves. The [inference module](https://github.com/GOLEM-lab/golem-ontology/wiki/inference-module) can then model how conclusions are drawn based on narrative interpretation, without conflating the actual events with their representations. By separating the narrative structure from the events, the model can apply different properties, such as **`dlp:follows`** (see [event module](https://github.com/GOLEM-lab/golem-ontology/wiki/Event-module)), to express relationships between events independently from how those events are sequenced or organized in the narrative. This distinction allows for more nuanced inference to be applied to both the events and the narrative structure within the ontology, making it a powerful tool for analyzing narrative forms and content.
+The use of the **`gc:G9_Narrative_Unit`** is a descriptive counterpart to events. It is an **information object** that refers to, but is distinct from, the actual event it describes. This distinction allows for the separate representation of the inference process that connects the narrative organization (**`gc:G7_Fabula`** and **`gc:G8_Syuzhet`**) with the events themselves. The [inference module](https://github.com/GOLEM-lab/golem-ontology/wiki/inference-module) can then model how conclusions are drawn based on narrative interpretation, without conflating the actual events with their representations. By separating the narrative organization from the events, the model can apply different properties, such as **`dlp:follows`** (see [event module](https://github.com/GOLEM-lab/golem-ontology/wiki/Event-module)), to express relationships between events independently from how those events are sequenced or organized in the narrative. This distinction allows for more nuanced inference to be applied to both the events and the narrative organization within the ontology, making it a powerful tool for analyzing narrative forms and content.
 
 ## References
 
