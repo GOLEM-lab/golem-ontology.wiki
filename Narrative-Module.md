@@ -27,7 +27,7 @@ The **Narrative Module** models **`gc:G7_Narrative_Sequence`** and includes clas
 ### Classes
 
 - **`gc:G5_Narrative_Event`**: Represents individual events within a narrative.
-- **`gc:G7_Narrative_Sequence`**: Represents various types of narrative structures. The `G7_Narrative_Sequence` is linked to `G14_Narrative_Stoff` and should have a constraint that `P2_has_type` is "Hyleme Sequence." This is represented using [SHACL](https://www.w3.org/TR/shacl/). 
+- **`gc:G7_Narrative_Sequence`**: Represents various types of narrative structures. The `G7_Narrative_Sequence` can be linked to `G14_Narrative_Stoff` with a constraint that `G7_Narrative_Sequence`, `P2_has_type` : "Hyleme sequence". This is represented using [SHACL](https://www.w3.org/TR/shacl/). 
 - **`gc:G9_Narrative_Unit`**: The minimal building block of a narrative, such as the descriptive counterpart of an event, a hyleme, or a motif.
 - **`gc:G10_Narrative_Function`**: Describes the functional roles that narrative units have in a story.
 - **`gc:G11_Narrative_Role`**: Describes the roles that characters play within the narrative, e.g. hero or narrator.
