@@ -1,6 +1,6 @@
 # IRI Naming Conventions for Instances in Knowledge Graph
 
-This page describes the IRI (Internationalized Resource Identifier) structure used for instances within our KG (knowledge graph). 
+This page describes the IRI (Internationalized Resource Identifier) structure used for instances within our KG (knowledge graph). Every IRI should be 10 digits in total (including letters).
 
 ## Prefix
 All IRIs for instances use this prefix:
@@ -22,7 +22,7 @@ All IRIs for instances use this prefix:
 [https://data.golemlab.eu/entity/F00000000X](https://data.golemlab.eu/entity/F00000000X)
 
 ### Wordcount of a Work
-[https://data.golemlab.eu/entity/W00000000X.WC00000000X](https://data.golemlab.eu/entity/W00000000X.WC00000000X)  
+[https://data.golemlab.eu/entity/W00000000X.WC00000000X](https://data.golemlab.eu/entity/W00000000X.WC0000000X)  
 > **Note:** `W00000000X` is the unique identifier for the specific work.
 
 ### Attribute Assignment (Inference)
