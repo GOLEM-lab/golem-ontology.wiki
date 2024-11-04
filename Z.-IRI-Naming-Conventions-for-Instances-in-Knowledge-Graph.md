@@ -24,8 +24,8 @@ Prefix of all IRIs for types (`crm:`E55_Type):
 ### Fandom
 [https://data.golemlab.eu/entity/F00000000X](https://data.golemlab.eu/entity/F00000000X)
 
-### Wordcount of a Work
-[https://data.golemlab.eu/entity/W00000000X.WC0000000X](https://data.golemlab.eu/entity/W00000000X.WC0000000X)  
+### Dimension of a Work
+[https://data.golemlab.eu/entity/W00000000X.D00000000X](https://data.golemlab.eu/entity/W00000000X.D00000000X)  
 > **Note:** `W00000000X` is the unique identifier for the specific work.
 
 ### Attribute Assignment (Inference)
