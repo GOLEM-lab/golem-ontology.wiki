@@ -44,6 +44,8 @@ Pannach, F. A. K. (2024). Narrative echoes across time and space.
 
 Pannach, F., Sporleder, C., May, W., Krishnan, A., & Sewchurran, A. (2021). Of lions and Yakshis. *Semantic Web*, 12(2), 219-239.
 
+Pier, J. (2008). After this, therefore because of this. *Theorizing narrativity*, 26.
+
 Propp, V. (1968). *Morphology of the folktale*. University of Texas Press.
 
 Pianzola, F. (2018). Looking at narrative as a complex system: The proteus principle. In *Narrating complexity* (pp. 101-122).
@@ -55,6 +57,10 @@ Ryan, M.-L. (2019). Space. In P. Hühn et al. (Eds.), *The living handbook of na
 Sanfilippo, E. M., & Ferrario, R. (2024). D3.1—Observations modeling: State of the art.
 
 Schöch, C., Hinzmann, M., Röttgermann, J., Dietz, K., & Klee, A. (2022). Smart modelling for literary history. *International Journal of Humanities and Arts Computing*, 16(1), 78–93.
+
+Segers, R., Caselli, T., & Vossen, P. (2018). The Circumstantial Event Ontology (CEO) and ECB+/CEO: An Ontology and Corpus for Implicit Causal Relations between Events. *Proceedings of the Eleventh International Conference on Language Resources and Evaluation (LREC 2018)*, 4585–4592.
+
+Vossen, P., Caselli, T., & Segers, R. (2021). A narratology-based framework for storyline extraction. Computational Analysis of Storylines: Making Sense of Events, 125, 125-140.
 
 Zgoll, A., Cuperly, B., & Cöster-Gilbert, A. (2023). In search of Dumuzi: An introduction to holistic narratology. In *The shape of stories* (pp. 285-350). Brill.
 
