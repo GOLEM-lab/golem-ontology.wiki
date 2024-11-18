@@ -1,0 +1,27 @@
+Here is a list of metadata of AO3 works in our knowledge graph:
+| Metadata           | Schema Predicate (schema) | Dublin Core Term (dct)     | CIDOC CRM (crm)/ LRMoo (lrm) | GOLEM Predicate (gc) |
+|--------------------|---------------------------|----------------------------|------------------|---------------|
+| Story ID           | schema:identifier         | dct:identifier             | |
+| Title              | schema:title              | dct:title                  | |
+| Author             | schema:creator            | dct:creator                | | 
+| Publisher          | schema:publisher          | dct:publisher              | |
+| Language           | schema:language           | dct:language               | |
+| Character          | | | gc:GP1i_has_Character |
+| Fandom             | | | P130_shows_features_of | |
+| Keywords           | schema:keywords           | dct:subject                | |
+| Summary            | schema:abstract           | dct:abstract               | |
+| Series             | schema:creativeWorkSeries | | |
+| Collection         | schema:collection | | |
+| Number of Words    | schema:size               | | crm:P43_has_dimension |
+| Number of Chapters | schema:size               | | crm:P43_has_dimension |
+| Number of Comments | schema:commentCount       | | crm:P43_has_dimension |
+| Number of Kudos    | schema:interactionStatistic |  |crm:P43_has_dimension |   
+| Other Measurement Metrics | | | crm:P43_has_dimension | |
+| Publication Status | schema:creativeWorkStatus | | |
+| Date Modified      | schema:dateModified       | dct:date                   |
+| Date Published     | schema:datePublished      | dct:date                   |
+| Date Packaged      | schema:endTime            | dct:date                   |
+| Content Warning    | schema:description.       | dct:description            | crm:P3_has_note |
+| Rating    | schema:description.       | dct:description            | crm:P3_has_note |
+
+Metadata not included: social_relationship (not directly link to works).
