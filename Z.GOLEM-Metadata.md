@@ -6,7 +6,7 @@ Here is a list of metadata of AO3 works in our knowledge graph:
 | Author             | schema:creator            | dct:creator                | | 
 | Publisher          | schema:publisher          | dct:publisher              | |
 | Language           | schema:language           | dct:language               | |
-| Character          | | | gc:GP1i_has_Character |
+| Character          | | | | gc:GP1i_has_Character |
 | Fandom             | | | P130_shows_features_of | |
 | Keywords           | schema:keywords           | dct:subject                | |
 | Summary            | schema:abstract           | dct:abstract               | |
