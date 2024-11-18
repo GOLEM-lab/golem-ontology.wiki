@@ -1,13 +1,14 @@
 Here is a list of metadata of AO3 works in our knowledge graph:
-| Metadata           | Schema Predicate (schema) | Dublin Core Term (dct)     | CIDOC CRM (crm)/ LRMoo (lrm) | GOLEM Predicate (gc) |
-|--------------------|---------------------------|----------------------------|------------------|---------------|
+| Metadata           | Schema Predicate (schema) | Dublin Core Term (dct)     | CIDOC CRM (crm)/ LRMoo (lrm) | DOLCE-Lite-Plus (dlp) | GOLEM Predicate (gc) |
+|--------------------|---------------------------|----------------------------|------------------|---------------|------|
 | Story ID           | schema:identifier         | dct:identifier             | |
 | Title              | schema:title              | dct:title                  | |
 | Author             | schema:creator            | dct:creator                | | 
 | Publisher          | schema:publisher          | dct:publisher              | |
 | Language           | schema:language           | dct:language               | |
-| Character          | | | | gc:GP1i_has_Character |
+| Character          | | | | | gc:GP1i_has_Character |
 | Fandom             | | | P130_shows_features_of | |
+| Social Relationship | | | | dlp:involved-in (domain:G1_Character) | |
 | Keywords           | schema:keywords           | dct:subject                | crm:P129_is_about | |
 | Summary            | schema:abstract           | dct:abstract               | crm:P129_is_about | |
 | Series             | schema:creativeWorkSeries | | lrm:R10_is_member_of | |
@@ -23,5 +24,3 @@ Here is a list of metadata of AO3 works in our knowledge graph:
 | Date Packaged      | schema:endTime            | dct:date                   |
 | Content Warning    | schema:description.       | dct:description            | crm:P3_has_note |
 | Rating    | schema:description.       | dct:description            | crm:P3_has_note |
-
-Metadata not included: social_relationship (not directly link to works).
