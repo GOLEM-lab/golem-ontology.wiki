@@ -8,10 +8,10 @@ Here is a list of metadata of AO3 works in our knowledge graph:
 | Language           | schema:language           | dct:language               | |
 | Character          | | | | gc:GP1i_has_Character |
 | Fandom             | | | P130_shows_features_of | |
-| Keywords           | schema:keywords           | dct:subject                | |
-| Summary            | schema:abstract           | dct:abstract               | |
-| Series             | schema:creativeWorkSeries | | |
-| Collection         | schema:collection | | |
+| Keywords           | schema:keywords           | dct:subject                | crm:P129_is_about | |
+| Summary            | schema:abstract           | dct:abstract               | crm:P129_is_about | |
+| Series             | schema:creativeWorkSeries | | lrm:R10_is_member_of | |
+| Collection         | schema:collection | | lrm:R10_is_member_of | |
 | Number of Words    | schema:size               | | crm:P43_has_dimension |
 | Number of Chapters | schema:size               | | crm:P43_has_dimension |
 | Number of Comments | schema:commentCount       | | crm:P43_has_dimension |
