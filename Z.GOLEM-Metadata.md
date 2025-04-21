@@ -30,7 +30,7 @@ These dimensions are linked to `crm:E54_Dimension`, which includes:
 - **Type** (e.g., `word count`, `kudos count`)
 - **Value** (the measurement)
 
-**Author**: Represented by `crm:E39_Actor`.
+**Author**: Represented by `crm:E39_Actor`. We are linking authorship to `lrm:F2_Expression` rather than `lrm:F1_Work` because there are cases of stories that are translated from other languages. In these cases, the author of the translation is different from the author of the original work.
 
 **Publisher**: Represented by `lrm:F11_Corporate_Body`.
 
