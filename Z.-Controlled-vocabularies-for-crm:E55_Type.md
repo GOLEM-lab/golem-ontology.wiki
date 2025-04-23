@@ -1,3 +1,5 @@
 Here we will list the controlled vocabularies that we use for values to be assigned to some instances of classes.
 
 For example, instances of the class `G10_Narrative_Function` can take values from the list of "Proppian functions" (`crm:E55_Type`).
+
+Several aspects of the GOLEM ontology are categorised using `crm:E55_Type` hierarchies to allow for more flexibility in the organization of knowledge according to different needs and theories. For example, different segmentations of the text (`lrm:F2_Expression`) could be "chapter", "paragraph", "sentence", "act", etc. Creating properties to measure each of these possible segmentation units wouldn't be practical. So, each instance of a segmentation unit can be specified using `com:E54_Dimension` with an additional `crm:E55_Type` (see the [Metadata](https://github.com/GOLEM-lab/golem-ontology/wiki/Z.GOLEM-Metadata) page).
